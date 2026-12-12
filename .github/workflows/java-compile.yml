@@ -23,12 +23,11 @@ jobs:
 
       - name: Verify Java compilation
         run: |
-          cd ReBeat
           javac -cp /mnt/server-zack/Android_sdk/platforms/android-33/android.jar -d /tmp/rebat-classes \
-            ReBeat/app/src/main/java/com/rebeat/MainActivity.java \
-            ReBeat/app/src/main/java/com/rebeat/ReBeatRenderer.java \
-            ReBeat/app/src/main/java/com/rebeat/ReBeatSurfaceView.java \
-            ReBeat/app/src/main/java/com/rebeat/parser/NoteData.java \
-            ReBeat/app/src/main/java/com/rebeat/parser/BeatmapParser.java \
-            ReBeat/app/src/main/java/com/rebeat/input/InputHandler.java \
-            ReBeat/app/src/main/java/com/rebeat/audio/AudioManager.java
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/MainActivity.java \
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/ReBeatRenderer.java \
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/ReBeatSurfaceView.java \
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/parser/NoteData.java \
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/parser/BeatmapParser.java \
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/input/InputHandler.java \
+            /mnt/server-zack/beat-recreation/ReBeat/app/src/main/java/com/rebeat/audio/AudioManager.java
