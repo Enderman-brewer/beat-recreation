@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.ReBeat" parent="Theme.Material.Day.NoActionBar">
+    </style>
