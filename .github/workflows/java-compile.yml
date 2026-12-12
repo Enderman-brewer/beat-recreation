@@ -24,10 +24,5 @@ jobs:
       - name: Verify Java compilation
         run: |
           cd ReBeat
-          /tmp/jdk21/jdk-21.0.12.1/bin/javac -cp /mnt/server-zack/Android_sdk/platforms/android-33/android.jar -d /tmp/rebat-classes \
+          javac -cp /mnt/server-zack/Android_sdk/platforms/android-33/android.jar -d /tmp/rebat-classes \
             ReBeat/app/src/main/java/com/rebeat/*.java
-      - name: Upload build artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: java-compile-artifacts
-          path: /tmp/rebat-classes
